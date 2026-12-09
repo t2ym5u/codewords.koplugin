@@ -61,6 +61,7 @@ return {
     "Mine", "Mousse", "Nuage d'Oort", "Observatoire", "Œuf", "Pétrole", "Pixel", "Plastique",
     "Pôle", "Processeur", "Programme", "Puce", "Pyramide", "Radio", "Rayon", "Robot",
     "Satellite artificiel", "Scanner", "Seconde", "Semence", "Serre", "Solstice", "Sonde", "Station spatiale",
-    "Système solaire", "Tableau périodique", "Tectonique", "Théorème", "Thermos", "Tremblement", "Tube à essai", "Tyrannosaure",
+    "Système solaire", "Tableau périodique", "Tectonique", "Théorème", "Tremblement", "Tube à essai", "Tyrannosaure",
     "Vent solaire", "Voie lactée", "Wi-Fi", "Zéro",
+    "Thermostat",
 }

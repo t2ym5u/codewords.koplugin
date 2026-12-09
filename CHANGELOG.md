@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.4.0] - 2026-12-09
+
+### Added
+- More than twice as many English words, hand-written: Classic 1,253 (was
+  500), History 691 (264), Geography 757 (264), Pop culture 580 (240),
+  Science 593 (240), Food 588 (232), Kids 583 (240); 5,045 in all (was
+  1,980), about 4,350 distinct across packs. The no-repeat history (5,000
+  words) still covers them all.
+- English grids are dealt from the bigger lists, so a two-reader game in
+  English deals other grids than before: both readers need this version.
+
+### Removed
+- Owner's content rule (2026-12-09): no character, film, series or product
+  still under copyright or trademark, in both languages (superheroes, Disney
+  and Pixar, Star Wars, Harry Potter, Tolkien, Tintin, Asterix, Smurfs,
+  video games, brand toys, copyrighted films and TV shows...), and Guy Fawkes.
+  The Pop culture packs are refilled with public-domain tales, myths,
+  classics, stage, circus and music words: English 741 words, French 493
+  (was 512). Grids dealt from the same seed, the Daily Challenge and
+  two-reader codes differ from before: both readers need this version.
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+
+
 ## [1.3.8] - 2026-12-09
 
 ### Changed
